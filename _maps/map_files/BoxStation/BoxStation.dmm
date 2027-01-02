@@ -53654,7 +53654,7 @@
 /area/station/science/genetics)
 "kkX" = (
 /obj/machinery/camera{
-	c_tag = "Nanotrasen Representitive's Office";
+	c_tag = "GATO Representitive's Office";
 	dir = 8
 	},
 /obj/structure/sign/warning/electric_shock/directional/west,

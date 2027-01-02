@@ -120845,7 +120845,7 @@
 "wPb" = (
 /obj/structure/table/reinforced,
 /obj/item/phone{
-	desc = "Supposedly a direct line to Nanotrasen Central Command. It's not even plugged in.";
+	desc = "Supposedly a direct line to GATO Central Command. It's not even plugged in.";
 	pixel_x = -5;
 	pixel_y = 6
 	},
