@@ -7,6 +7,7 @@
 		/datum/reagent/medicine/morphine,
 		/datum/reagent/toxin/plasma,
 		/datum/reagent/drug/space_drugs,
+		/datum/reagent/medicine/cordiolis_hepatico, // XMP ADDON - This is likely to be used for crisis management. It's still reccomended to request expropriated emag use from the HoS, Captain or CC!
 	)
 	/// Tier 2 dispenser reagents
 	var/static/list/default_upgrade_reagents = list(
